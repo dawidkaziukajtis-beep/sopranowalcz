@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pizzeria Soprano – Wałcz · pizza 30, 40 i 60 cm</title>
+<meta name="description" content="Pizzeria Soprano w Wałczu – pizza w rozmiarach 30, 40 i 60 cm, amerykańskie burgery z czystej wołowiny. Dostawa gratis powyżej 80 zł. Tel. 67 258 48 08.">
+<meta name="theme-color" content="#16110d">
+<link rel="canonical" href="https://sopranowalcz.pl/">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pizzeria Soprano">
+<meta property="og:title" content="Pizzeria Soprano – Wałcz · pizza 30, 40 i 60 cm">
+<meta property="og:description" content="Pizzeria Soprano w Wałczu – pizza w rozmiarach 30, 40 i 60 cm, amerykańskie burgery z czystej wołowiny. Dostawa gratis powyżej 80 zł. Tel. 67 258 48 08.">
+<meta property="og:url" content="https://sopranowalcz.pl/">
+<meta property="og:image" content="https://sopranowalcz.pl/img/hero-pizza.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo-mark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/AlfaSlabOne.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/KaushanScript.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Pizzeria Soprano",
+  "url": "https://sopranowalcz.pl/",
+  "image": "https://sopranowalcz.pl/img/hero-pizza.jpg",
+  "telephone": "+48 67 258 48 08",
+  "servesCuisine": ["Pizza", "Burgery"],
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ul. Kaszubska 1/3",
+    "postalCode": "78-600",
+    "addressLocality": "Wałcz",
+    "addressCountry": "PL"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "11:00", "closes": "21:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "12:00", "closes": "22:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "12:00", "closes": "23:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "13:00", "closes": "21:00" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!--
+  Jak edytować treść:
+  • menu i ceny  → plik menu.js
+  • pozostałe teksty → ten plik (index.html), szukaj interesującego fragmentu
+  • zdjęcia      → folder img/
+  • wygląd       → style.css
+-->
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#start" aria-label="Pizzeria Soprano – początek">
+      <img class="brand-logo" src="wordmark.svg" alt="Pizzeria Soprano" width="2172" height="724">
+    </a>
+
+    <span class="badge status-pill" id="openStatus">Sprawdzam godziny…</span>
+
+    <nav class="nav" id="nav" aria-label="Główna nawigacja">
+      <a href="#menu">Menu</a>
+      <a href="#o-nas">O nas</a>
+      <a href="#godziny">Godziny</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="nav-cta" href="tel:+48672584808">Zamów: 67 258 48 08</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Otwórz menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="start">
+    <div class="hero-media" aria-hidden="true">
+      <img class="hero-photo" src="img/hero-pizza.jpg" alt="" width="1920" height="975" fetchpriority="high">
+      <div class="hero-shade"></div>
+    </div>
+
+    <div class="hero-inner">
+      <img class="hero-wordmark" src="wordmark.svg" alt="Pizzeria Soprano" width="2172" height="724">
+      <p class="hero-eyebrow">Wałcz · ul. Kaszubska 1/3</p>
+      <h1>Ponad 20 lat tradycji i smaku</h1>
+      <p class="hero-lead">Własne ciasto dopracowywane latami, niepowtarzalne kraftowe sosy i porcje w rozmiarach 30, 40 i 60 cm. Dostawa gratis na terenie Wałcza od 80 zł.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#menu">Zobacz menu</a>
+        <a class="btn btn-ghost" href="tel:+48672584808">Zamów telefonicznie</a>
+      </div>
+    </div>
+
+    <a class="hero-scroll" href="#menu" aria-label="Przejdź do menu">
+      <span></span>
+    </a>
+  </section>
+
+  <div class="ticker">
+    <p class="ticker-glow">Największa pizza w mieście · 60 cm</p>
+  </div>
+
+  <section class="showcase" aria-label="Nasze specjalności">
+    <article class="show-card show-card--wide reveal">
+      <img src="img/pizza-slice.jpg" alt="Kawałek gorącej pizzy z ciągnącym się serem" width="1280" height="834">
+      <div class="show-caption">
+        <span class="show-kicker">Prosto z pieca</span>
+        <h2>Pizza 30 · 40 · 60 cm</h2>
+      </div>
+    </article>
+    <article class="show-card reveal">
+      <img src="img/burger.jpg" alt="Soczysty burger wołowy z cheddarem i bekonem" width="1920" height="1440">
+      <div class="show-caption">
+        <span class="show-kicker">200 g czystej wołowiny</span>
+        <h2>Amerykańskie burgery</h2>
+      </div>
+    </article>
+    <article class="show-card reveal">
+      <img src="img/pizza-oven.jpg" alt="Pizza wyciągana z pieca opalanego drewnem" width="1920" height="1280">
+      <div class="show-caption">
+        <span class="show-kicker">Własne ciasto i sosy</span>
+        <h2>Rzemieślnicza robota</h2>
+      </div>
+    </article>
+  </section>
+
+  <section class="section menu" id="menu">
+    <div class="section-head">
+      <h2>Nasze menu</h2>
+      <div class="menu-sizes" id="menuSizes" aria-hidden="true"></div>
+    </div>
+
+    <div class="menu-groups" id="menuGroups">
+      <!-- menu renderuje się z pliku menu.js -->
+    </div>
+
+    <p class="menu-note" id="menuNote">SAM WYBIERASZ GRUBOŚĆ CIASTA</p>
+  </section>
+
+  <section class="section about" id="o-nas">
+    <div class="about-copy">
+      <p class="eyebrow">O nas</p>
+      <h2>Pizza, którą robimy z pasji</h2>
+      <p>Od ponad 20 lat serwujemy pizzę w centrum Wałcza. Własne ciasto dopracowywaliśmy latami, a niepowtarzalne kraftowe sosy robimy sami. Gotowanie to dla nas nie tylko zawód – to pasja, z której wciąż czerpiemy radość. Przyjmujemy też zamówienia na urodziny, rocznice, chrzciny, komunie i imprezy firmowe.</p>
+      <ul class="stats">
+        <li><strong>20+ lat</strong><span>doświadczenia w Wałczu</span></li>
+        <li><strong>30–60 cm</strong><span>trzy rozmiary pizzy</span></li>
+        <li><strong>Gratis</strong><span>dostawa w mieście od 80 zł</span></li>
+      </ul>
+      <div class="quote-card">
+        <blockquote>„Pieniądze szczęścia nie dają… ale jedzenie owszem!”</blockquote>
+        <cite>Pizzeria Soprano · Wałcz</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="section hours" id="godziny">
+    <div class="hours-copy">
+      <p class="eyebrow">Kiedy otwarte</p>
+      <h2>Godziny otwarcia</h2>
+      <p>Wpadnij na miejscu albo zadzwoń – dowozimy na terenie Wałcza.</p>
+      <p class="hours-cta"><a class="btn" href="tel:+48672584808">Zadzwoń: 67 258 48 08</a></p>
+    </div>
+    <table class="hours-table">
+      <caption class="visually-hidden">Godziny otwarcia pizzerii</caption>
+      <tbody>
+        <tr data-day="1"><th scope="row">Poniedziałek</th><td>11:00 – 21:00</td></tr>
+        <tr data-day="2"><th scope="row">Wtorek</th><td>11:00 – 21:00</td></tr>
+        <tr data-day="3"><th scope="row">Środa</th><td>11:00 – 21:00</td></tr>
+        <tr data-day="4"><th scope="row">Czwartek</th><td>11:00 – 21:00</td></tr>
+        <tr data-day="5"><th scope="row">Piątek</th><td>12:00 – 22:00</td></tr>
+        <tr data-day="6"><th scope="row">Sobota</th><td>12:00 – 23:00</td></tr>
+        <tr data-day="0"><th scope="row">Niedziela</th><td>13:00 – 21:00</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section contact" id="kontakt">
+    <div class="section-head">
+      <p class="eyebrow">Kontakt</p>
+      <h2>Znajdź nas</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <span class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        </span>
+        <h3>Odwiedź nas</h3>
+        <p>ul. Kaszubska 1/3<br>78-600 Wałcz</p>
+        <a href="https://maps.google.com/?q=Kaszubska+1+Wałcz" target="_blank" rel="noopener">Otwórz w mapach →</a>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2Z"/></svg>
+        </span>
+        <h3>Zadzwoń</h3>
+        <p>Zamówienia i rezerwacje</p>
+        <a href="tel:+48672584808">67 258 48 08</a>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>
+        </span>
+        <h3>Online</h3>
+        <p>Menu i nowości</p>
+        <a href="https://sopranowalcz.pl/">sopranowalcz.pl</a><br>
+        <a href="https://www.facebook.com/share/1b8chpASDL/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <img class="footer-logo" src="wordmark.svg" alt="" width="2172" height="724" aria-hidden="true">
+  <p>© <span id="year"></span> Pizzeria Soprano · ul. Kaszubska 1/3, 78-600 Wałcz · tel. 67 258 48 08</p>
+  <details>
+    <summary>Źródła zdjęć</summary>
+    <p>Zdjęcia z Wikimedia Commons: „Pizza Tradición Napolitana” – Rjcastillo (CC BY-SA 4.0), „Smashburger BBQ bacon cheddar burger…” – Celeste Lindell (CC BY 2.0), „Cheese crust pizza” – jeffreyw (CC BY 2.0), „Cotogna pizza oven” – Dale Cruse (CC BY 2.0), „Woman topping with tomato sauce a homemade pizza dough” – Nenad Stojkovic (CC BY 2.0). Treść licencji: <a href="https://creativecommons.org/licenses/" target="_blank" rel="noopener">creativecommons.org/licenses</a>.</p>
+  </details>
+</footer>
+
+<div class="callbar" aria-label="Szybkie zamówienie">
+  <a class="callbar-menu" href="#menu">Menu</a>
+  <a class="callbar-call" href="tel:+48672584808">Zadzwoń i zamów</a>
+</div>
+
+<a class="fb-float" href="https://www.facebook.com/share/1b8chpASDL/" target="_blank" rel="noopener" aria-label="Pizzeria Soprano na Facebooku">
+  <svg viewBox="0 0 320 512" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>
+</a>
+
+<script src="menu.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
